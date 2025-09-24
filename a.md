@@ -1,4 +1,5 @@
 hanyang
 university
 erica
-department of AI
+department of
+김미현
